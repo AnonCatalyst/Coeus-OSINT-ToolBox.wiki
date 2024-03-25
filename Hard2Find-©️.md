@@ -74,7 +74,7 @@ Hard2Find ©️ is a leading development company specializing in open-source int
 Hard2Find ©️ was founded by two visionary individuals with a passion for open-source intelligence (OSINT) and a commitment to innovation and excellence in the field. Meet our co-founders:
 
 #### 1. AnonCatalyst 
-istoleyourbutter is a seasoned OSINT professional with years of experience in the industry. With a background in cybersecurity and data analytics, Boucy brings a wealth of knowledge and expertise to the table. As a co-founder of Hard2Find ©️, Boucy is dedicated to pushing the boundaries of what is possible in the world of OSINT, driving innovation, and delivering exceptional results to our clients.
+istoleyourbutter is a seasoned OSINT professional with years of experience in the industry. With a background in cybersecurity and data analytics, AnonCatalyst brings a wealth of knowledge and expertise to the table. As a co-founder of Hard2Find ©️, AnonCatalyst is dedicated to pushing the boundaries of what is possible in the world of OSINT, driving innovation, and delivering exceptional results to our clients.
 
 #### 2. Boucy 
 (Placeholder)
